@@ -1,1 +1,7 @@
 # Assignment_on_SIA
+
+When I consider Introduction to System Integration and Architecture, I think that it will make me perceive how various components of technology relate and interact with each other. I usually pay attention to one particular thing (programming or hardware) but this topic seems to reflect a larger picture about how systems are developed and designed in general. I do think it will help me in viewing how hardware, software, and networks all interface to make a complete system work properly.
+
+I also anticipate that the subject will impart practical knowledge to me, more so in solving compatibility issues among systems. It is common that, organizations implement various technologies simultaneously and being able to integrate them easily will be of great use. I also believe that learning about architecture will assist me in designing technical systems that are efficient and secure besides being functional and this I already know is significant in applications that take place in the real world.
+
+Finally, I believe that this topic will help me to treat problems in an improved fashion. Knowledge in integration and architecture will allow me to think more analytically in terms of how systems ought to be designed and how they can be changed to meet future demands. I would also like to have practical activities or projects that could allow me to apply what I learned. On the whole, I believe that this topic will be more useful in my future IT career and make my understanding about how technology really operates under the hood.
